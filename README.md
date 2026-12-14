@@ -1,4 +1,4 @@
-# Go Sample Pipelines in Harness
+# Go Sample Pipelines in Harness test
 
 Introduction
 ========================
@@ -27,4 +27,4 @@ Bring Your Own Infrastructure:
 
 ## Licensing
 
-MIT License
+MIT License 
