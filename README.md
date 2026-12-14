@@ -1,4 +1,4 @@
-# Go Sample Pipelines in Harness test1
+# Go Sample Pipelines in Harness 
 
 Introduction
 ========================
